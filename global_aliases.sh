@@ -1,6 +1,7 @@
 alias ls='lsd'
 alias ll='lsd -AlFh'
 alias l='lsd -lhF'
+alias lt='lsd --tree'
 
 alias history='history 0'
 
