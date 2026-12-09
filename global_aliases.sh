@@ -1,7 +1,8 @@
 alias ls='lsd'
 alias ll='lsd -AlFh'
 alias l='lsd -lhF'
-alias lt='lsd --tree'
+alias lt="lsd --tree --ignore-glob='.git'"
+alias lta="lsd --tree --almost-all --ignore-glob='{.git,node_modules,target,.venv}'"
 
 alias history='history 0'
 
