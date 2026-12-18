@@ -88,3 +88,4 @@ fdignore = "~/.config/fd/ignore"
 
 [skills.files]
 "skills/pair-programming" = "~/.agents/skills/pair-programming"
+"skills/project-kickoff" = "~/.agents/skills/project-kickoff"
