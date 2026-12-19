@@ -47,3 +47,5 @@ cd "$TEMP"
 	/my-files/laptop-backup
 
 rm -rf "$TEMP"
+
+"$HOME/code/stremio-setup/scripts/laptop/offsite.sh"
