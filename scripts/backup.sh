@@ -46,6 +46,7 @@ cd "$TEMP"
 	$(ls -A "$TEMP") \
 	/my-files/laptop-backup
 
+cd "$HOME"
 rm -rf "$TEMP"
 
 "$HOME/code/stremio-setup/scripts/laptop/offsite.sh"
